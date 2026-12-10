@@ -6,11 +6,11 @@ My work through Andrej Karpathy's [Neural Networks: Zero to Hero](https://www.yo
 
 | File | What it is |
 |---|---|
-| `gpt_dev.ipynb` | Notebook following the lecture step by step: data, tokenizer, bigram baseline, self-attention |
+| `notebooks/gpt_dev.ipynb` | Notebook following the lecture step by step: data, tokenizer, bigram baseline, self-attention |
 | `bigram.py` | Bigram language model on Tiny Shakespeare (the lecture's baseline) |
 | `mini_gpt.py` | Character-level decoder-only Transformer on Tiny Shakespeare (6 layers, 6 heads, `n_embd=384`). Attention can run manually or through fused `F.scaled_dot_product_attention` (`use_sdpa`) |
 | `bench_attention.py` | Benchmarks on mini_gpt manual attention against fused SDPA: forward-pass time and peak GPU memory for sequence lengths 128 to 2048 (CUDA only) |
-| `gpt_addition_dev.ipynb` | Development notebook for the arithmetic exercise |
+| `notebooks/gpt_addition_dev.ipynb` | Development notebook for the arithmetic exercise |
 | `gpt_addition.py` | **Exercise:** a small GPT trained to add and subtract 3-digit numbers |
 | `input.txt` | Tiny Shakespeare dataset |
 
