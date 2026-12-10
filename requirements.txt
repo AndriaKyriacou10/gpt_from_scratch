@@ -1,0 +1,4 @@
+torch>=2.0
+numpy
+matplotlib   # optional: attention-map plot (commented out in gpt_addition.py)
+tiktoken     # GPT-2 tokenizer, train_gpt.py only
