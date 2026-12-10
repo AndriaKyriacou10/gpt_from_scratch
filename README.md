@@ -30,6 +30,8 @@ forward + backward pass at increasing context lengths `T`.
 | 1024 | 213.18 | 1192 | 53.80  | 316 | 3.96× | 74% |
 | 2048 | 776.58 | 4278 | 123.59 | 606 | 6.28× | 86% |
 
+![Manual vs SDPA](assets/attention_benchmark.png)
+*Manual attention's memory growth per doubling of T rises from ×1.6 to ×3.6 as the T × T attention matrices start to dominate, while SDPA's stays below ×2 because it never builds them.*
 ### Why the gap grows with `T`
 
 - **Manual attention materializes the `(B, n_head, T, T)` score matrix**, and the scores,
@@ -75,7 +77,7 @@ python gpt_addition.py --mode test    # loads gpt_add_sub.pth, prints accuracy a
 
 ### Attention maps
 
-![Attention maps of a 2-layer, 4-head addition model on 1234+5678](Figure_1.png)
+![Attention maps of a 2-layer, 4-head addition model on 1234+5678](assets/Figure_1.png)
 
 Attention patterns of a 4-digit addition model on `1234+5678=2196` (answer reversed). Rows are query tokens, columns are the tokens attended to.
 
