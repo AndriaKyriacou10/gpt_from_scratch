@@ -74,7 +74,12 @@ From the lecture description: *train a GPT on adding two numbers, a+b=c.*
 python gpt_addition.py --mode train   # trains and saves gpt_add_sub.pth
 python gpt_addition.py --mode test    # loads gpt_add_sub.pth, prints accuracy and sample sums
 ```
-
+### Results
+On 68268 held-out pairs:
+- Overall Accuracy: 99.8 %
+- Addition: 100%
+- Subtraction: 99.5%
+  
 ### Attention maps
 
 ![Attention maps of a 2-layer, 4-head addition model on 1234+5678](assets/Figure_1.png)
