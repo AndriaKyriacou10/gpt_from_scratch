@@ -76,9 +76,9 @@ python gpt_addition.py --mode test    # loads gpt_add_sub.pth, prints accuracy a
 ```
 ### Results
 On 68268 held-out pairs:
-- Overall Accuracy: 99.8 %
-- Addition: 100%
-- Subtraction: 99.5%
+- **Overall Accuracy**: 99.8 %
+- **Addition**: 100%
+- **Subtraction**: 99.5%
   
 ### Attention maps
 
